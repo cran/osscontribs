@@ -1,0 +1,16 @@
+7d3897801c920c1b9a6cd36f4114867f *DESCRIPTION
+164f7d37bed3975d49b115611dcd02df *NAMESPACE
+a1e2b534268690c013376bb40ebf86b1 *R/data.R
+e230a190b47c98fc0f653d2d3be19e27 *data/oss_commits.rda
+52754c552e91be51709f1b86e9b495f8 *data/oss_contributors.rda
+d293be795294319ec7306481e9c60323 *data/oss_contributors_daily.rda
+3748445fabe567ccdc3990f467049edd *data/oss_daily_authors.rda
+5747c40d66420b43d350afc0317ee08f *data/oss_daily_commits.rda
+725903c9221569a7c485d53899f44260 *data/oss_weekly_commits.rda
+de705a26bd7e4eea937f6933e0c2a61b *inst/CITATION
+4f0426faf7db52efbe3142e4134fa0af *man/oss_commits.Rd
+c9ca7c0c77fcb9516d966316121f75bf *man/oss_contributors.Rd
+3ccfb58bdef742e26dbc1723f5b58041 *man/oss_contributors_daily.Rd
+377b31459ecbd007a74956ddb404477a *man/oss_daily_authors.Rd
+aaecc9b002b18337f3ca8ce37553b9b7 *man/oss_daily_commits.Rd
+e56b10dc0eee329cf0cd7fa916583efd *man/oss_weekly_commits.Rd
